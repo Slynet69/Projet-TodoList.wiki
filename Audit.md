@@ -1,0 +1,1 @@
+Les perfomances d'une application concurrent ont été analysées. En voici les conclusions applicables à notre application
