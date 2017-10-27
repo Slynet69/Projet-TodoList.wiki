@@ -12,12 +12,12 @@ Les actions demandées par l'utilisateurs ainsi que les modifications de rendu s
 
 -controller.js: gere le lien entre l'objet-tâche et son affichage.
 
--view.js: gere la vue client en fonction des commandes selectionnées
+-view.js: gere la vue client en fonction des commandes selectionnées (edit, remove, etc)
 
--template.js : 
+-template.js : gere le modèle général de la page principale après ajout d'une 1ere tâche (ajouts onglets "active", "completed", etc...
 
--model.js
+-model.js : gere l instanciation de nouveaux objets-tâches et leur stockage.Fait le lien entre actions demandées sur objet et stockage (actions edit, remove) 
 
--store.js
+-store.js :gere la collection d'objets, repercute les actions demandées sur la collection d'objet (add, remove, etc)
 
--helper.js
+-helper.js: liste des fonctions crées pour gérer le DOM (query selector)
