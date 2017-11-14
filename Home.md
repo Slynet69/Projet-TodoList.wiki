@@ -3,3 +3,4 @@ Bienvenue sur le wiki du projet TodoList OC
 
 * [Description](https://github.com/Slynet69/Projet-TodoList/wiki/1.Description)
 * [Fonctionnement utilisateur](https://github.com/Slynet69/Projet-TodoList/wiki/2a.-Fonctionnement-utilisateur)
+* [Fonctionnement technique](https://github.com/Slynet69/Projet-TodoList/wiki/2b.-Fonctionnement-technique)
